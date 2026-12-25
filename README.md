@@ -12,7 +12,7 @@ git clone https://github.com/terlexory/MetroThemeZyme.git
 Or just clone it via the website if you don't have Git
 
 
-3. Move the folder over to `C:\Program Files (x86)\Zyme\zyme_data\client`
+3. Move the folder over to `C:\Program Files (x86)\Zyme\skins`
 
 4. Start Zyme
 
